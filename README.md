@@ -1,5 +1,9 @@
 # MSApparkCar
 
+<p align="center">
+  <img src="assets/logo.svg" alt="Logo de la aplicación" width="110" />
+</p>
+
 [![Python](https://img.shields.io/badge/Python-3776ab?style=for-the-badge&labelColor=1e3a8a&logo=python&logoColor=white)](https://www.python.org) [![Django](https://img.shields.io/badge/Django-092e20?style=for-the-badge&labelColor=052e16&logo=django&logoColor=white)](https://www.djangoproject.com) [![MySQL](https://img.shields.io/badge/MySQL-4479a1?style=for-the-badge&labelColor=0c2a4a&logo=mysql&logoColor=white)](https://www.mysql.com) [![Docker](https://img.shields.io/badge/Docker-2496ed?style=for-the-badge&labelColor=0c2a4a&logo=docker&logoColor=white)](https://www.docker.com)
 
 API REST de ejemplo para gestión de **productos** (CRUD) construida con
